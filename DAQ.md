@@ -28,7 +28,22 @@
 ### 機能
 Convert_CAENbinROOTの出力ファイル(ファイル名:infilename)を入力し、指定したチャンネル(targetChNo)のみ抜き出して、rootファイル(ファイル名:outfilename)を出力する。<br>
 outfilenameが空かデフォルトの時、出力ファイル名は自動的に決まる(例:xxxx.root -> xxxx_targetChNo.root、targetChNoの部分はtargetChNoの値)。
+## ForExtract_Channel
+### 戻り値
+**なし**
+### 引数
+1. **TString型 infilename**
+2. **int型 max**
+3. **int型 min(Default=1)**
+### 機能
+入力ファイル(infilename)からextract_channelを用いてチャンネルを連続して抜き出す(チャンネル範囲の数だけファイルが追加でできる)。<br>
+抜き出すチャンネルの範囲は最大値(max)と最小値(min)で指定する。(CAENは最小が0なので指定必須)
 
 # テクノAP
+extract_channelとForExtract_Channelに関してはCAEN側と大まかな仕様が共通なので省略。<br>
+ただし実行にはKR_math.ccのincludeが必須(14行目参照)。github上ではadditional_includeに存在。
 ## main
-## ForExtract_Channel
+基本的に値を書き換えて実際に使うのはこっち。<br>
+変数の宣言時にconstから始まっている部分を書き換えて使う。foldername、fin_name、fout_name、info_name、exfin_nameは実際の使用環境に合わせて弄ること。
+## Convert_TechbinROOT
+名前、内部の処理がConvert_CAENbinROOTと異なるが、戻り値、引数は同一、機能は大体共通。
