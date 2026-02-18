@@ -1,4 +1,7 @@
 # CAEN
+## main
+基本的に値を書き換えて実際に使うのはこっち。<br>
+変数の宣言時にconstから始まっている部分を書き換えて使う。foldername、fin_name、fout_name、info_name、exfin_nameは実際の使用環境に合わせて弄ること。
 ## Convert_CAENbinROOT
 ### 戻り値
 **int型**
@@ -25,8 +28,7 @@
 ### 機能
 Convert_CAENbinROOTの出力ファイル(ファイル名:infilename)を入力し、指定したチャンネル(targetChNo)のみ抜き出して、rootファイル(ファイル名:outfilename)を出力する。<br>
 outfilenameが空かデフォルトの時、出力ファイル名は自動的に決まる(例:xxxx.root -> xxxx_targetChNo.root、targetChNoの部分はtargetChNoの値)。
-## main
 
 # テクノAP
-## ForExtract_Channel
 ## main
+## ForExtract_Channel
