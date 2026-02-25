@@ -22,3 +22,12 @@ TH2Dは二次元ヒストグラムであり、ビンには小数も格納でき�
 [CERN ROOT:TGraph Class Reference](https://root.cern.ch/doc/master/classTGraph.html)より
 
 ROOTにおけるグラフはベースが棒グラフであるヒストグラムと違い、グラフエリア上に点をプロットするグラフである。TGraphは誤差なしのグラフ、TGraphErrorは誤差ありのグラフである。Draw時のオプションで点同士を線で繋ぐかなどを設定できる。
+<br>
+<br>
+# ヒストグラムとグラフのパーツ
+## 軸(TAxis)
+グラフの横軸と縦軸、二次元以上のヒストグラムでは3本目の軸(図的には手前から奥)が存在する。それぞれX軸、Y軸、Z軸にあたり、ヒストグラムやグラフに対してGetXaxis、GetYaxis、GetZaxisでポインタを取得できる。
+### 軸タイトル(Title)
+各軸のタイトル。上の図だとX titleとY titleがそれ。主なパラメータとしてフォント(Font)、オフセット(Offset)、サイズ(Size)、テキストが存在する。軸のポインタに対してGetTitleでテキストとしての取得、SetTitleでテキストの設定ができる。
+### ラベル(Label)
+各軸の目盛りに書かれる数字。主なパラメータとしてフォント(Font)、オフセット(Offset)、サイズ(Size)が存在する。
