@@ -1,6 +1,6 @@
 * コーディング解説
   * [[Getter & Setter]]
-  * [[ヒストグラムとグラフ]]
+  * [[Histogram & Graph]]
 * 関数解説
   * [[additional_include]]
   * [[DAQ]]
