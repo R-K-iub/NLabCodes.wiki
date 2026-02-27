@@ -1,5 +1,5 @@
 * コーディング解説
-  * [[GetterとSetter]]
+  * [[Getter & Setter]]
   * [[ヒストグラムとグラフ]]
 * 関数解説
   * [[additional_include]]
