@@ -3,4 +3,5 @@
   * [[Histogram & Graph]]
 * 関数解説
   * [[additional_include]]
+  * [[kaiseki]]
   * [[DAQ]]
