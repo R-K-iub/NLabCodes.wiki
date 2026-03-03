@@ -1,4 +1,5 @@
 * コーディング解説
+  * [[Class]]
   * [[function]]
   * [[Getter & Setter]]
   * [[Histogram & Graph]]
